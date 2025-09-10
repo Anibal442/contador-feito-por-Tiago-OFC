@@ -1,0 +1,250 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>melhor contador da história com javascript</title>
+    <style>
+     body {
+        background-color: orangered;
+        border: 1px solid yellow;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+     }
+     h1{text-align: center;}
+    </style>
+</head>
+<body>
+    <h1>contador - Java script</h1>
+    <p>0</p>
+    <button onclick="mais()">Mais</button>
+    <button onclick="menos()">Menos</button>
+    <script>
+       let numemerodocontador = 0
+       alert("Lucas,esse é um contador funcional")
+       function mais() {
+        numemerodocontador = numemerodocontador + 1
+        console.log(numemerodocontador)
+        numetela()
+       }
+       function menos() {
+        numemerodocontador = numemerodocontador - 1
+        numetela()
+    }
+       function numetela() {
+        const p = document.querySelector("p")
+        p.innerText = numemerodocontador
+       }
+       numetela()
+    </script>
+</body>
+</html>
